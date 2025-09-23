@@ -30,6 +30,8 @@ import { TypeOrmModule } from "@nestjs/typeorm";
       autoLoadEntities: true,
       dropSchema: false,
     }),
+
+    BotModule,
   ],
   controllers: [],
   providers: [],
